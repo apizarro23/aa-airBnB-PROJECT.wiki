@@ -19,11 +19,12 @@ Welcome to the aa-airBnB-PROJECT wiki!
 ***
 
 # **PSEUDOCODE OF YOUR REDUX STATE SHAPE**
-`store = {
+``` js
+store = {
     session: {},
-    properties: {
-        propertyId: {
-            propertyData,
+    spots: {
+        spotId: {
+            spotData,
             reviews:{
                 reviewId: {
                         reviewData,
@@ -38,10 +39,11 @@ Welcome to the aa-airBnB-PROJECT wiki!
         reviewId: {
             reviewData,
             user: {userData of user that reviewed}.
-            property: {propertyData for the review}
+            spot: {spotData for the review}
         },
         optionalOrderedList: []
     }
-}`
+}
+```
 
 
