@@ -1,7 +1,5 @@
 Welcome to the aa-airBnB-PROJECT wiki!
 
-Welcome to the aa-airBnB-PROJECT wiki!
-
 ***
 
 # **DATABASE SCHEMA WITH RELATIONSHIPS**
